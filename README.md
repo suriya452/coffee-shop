@@ -17,3 +17,9 @@
 ```bash
 node src/app.ts
 ```
+
+## การติดตั้ง
+
+```bash
+npm install
+```
