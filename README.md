@@ -1,25 +1,33 @@
 # Coffee Shop
 
-## ชื่อนักศึกษา
+## Coffee API (Lab 04)
 
-นายสุริยะ เกิดพงศ์
+เว็บเซอร์วิสจัดการเมนูกาแฟด้วย Hono เก็บข้อมูลใน array ในหน่วยความจำ (ข้อมูลหายเมื่อรีสตาร์ท server)
 
-## รหัสนักศึกษา
+### Endpoint
 
-67316692
+| Method | Path | สำเร็จ | ผิดพลาด |
+| ------ | ---- | ------ | ------- |
+| GET | /api/coffees | 200 + array | – |
+| GET | /api/coffees/:id | 200 | 404 |
+| POST | /api/coffees | 201 | 400 (ขาด name, price หรือ type) |
+| PATCH | /api/coffees/:id | 200 | 404 |
+| DELETE | /api/coffees/:id | 204 | 404 |
 
-## คำอธิบายโปรเจกต์
-
-โปรเจกต์ Coffee Shop เป็นโปรแกรม TypeScript สำหรับจัดการเมนูกาแฟ ค้นหาและกรองเมนูคำนวณราคา และจัดการคำสั่งซื้อ
-
-## วิธีรัน
+### วิธีรัน server
 
 ```bash
-node src/app.ts
+cd server
+npm install
+npm run dev      # รันที่ http://localhost:8081 (เปลี่ยนพอร์ตด้วย PORT)
 ```
 
-## การติดตั้ง
+ทดสอบด้วยมือ: เปิด `docs/coffees.http` ใน VS Code (ส่วนขยาย REST Client) แล้วกด Send Request
+
+### วิธีทดสอบ
 
 ```bash
-npm install
+cd server
+npm run typecheck
+npm test
 ```
