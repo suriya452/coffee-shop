@@ -1,0 +1,34 @@
+### ทดสอบ Coffee Shop API ด้วย VS Code REST Client (คลิก "Send Request" เหนือแต่ละคำขอ)
+@baseUrl = http://localhost:8081/api
+
+GET {{baseUrl}}/hello
+
+### อ่านเมนูทั้งหมด ต้องได้ 200
+GET {{baseUrl}}/coffees
+
+### อ่านเมนู id 1 ต้องได้ 200
+GET {{baseUrl}}/coffees/1
+
+### สร้างเมนูใหม่ ต้องได้ 201 Created
+POST {{baseUrl}}/coffees
+Content-Type: application/json
+
+{ "name": "Cappuccino", "price": 60, "type": "hot", "description": "คาปูชิโน่ฟองนม" }
+
+### แก้ไขบางฟิลด์ ต้องได้ 200
+PATCH {{baseUrl}}/coffees/1
+Content-Type: application/json
+
+{ "price": 55, "available": false }
+
+### ลบเมนู ต้องได้ 204 No Content
+DELETE {{baseUrl}}/coffees/4
+
+### ส่งข้อมูลไม่ครบ ต้องได้ 400
+POST {{baseUrl}}/coffees
+Content-Type: application/json
+
+{ "name": "No Price" }
+
+### เมนูที่ไม่มีอยู่ ต้องได้ 404
+GET {{baseUrl}}/coffees/999
