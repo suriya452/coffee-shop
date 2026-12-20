@@ -1,7 +1,7 @@
 # Coffee Shop (273372)
-# Coffee Shop ร้านกาแฟของ Nattapon
+# Coffee Shop ร้านกาแฟของ Suriya
 
-author: ณัฐพล คุ้มใหญ่โต 66xxxxxx
+author: สุริยะ เกิดพงษ์ 67316692
 
 คำอธิบาย: แสดงเมนูกาแฟต่างๆ
 
