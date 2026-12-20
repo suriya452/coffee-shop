@@ -1,10 +1,15 @@
-# Coffee Shop
+# Coffee Shop (273372)
+# Coffee Shop ร้านกาแฟของ Nattapon
+
+author: ณัฐพล คุ้มใหญ่โต 66xxxxxx
+
+คำอธิบาย: แสดงเมนูกาแฟต่างๆ
+
+how to start: npm install & npm run start
 
 ## Coffee API (Lab 04)
 
-เว็บเซอร์วิสจัดการเมนูกาแฟด้วย Hono เก็บข้อมูลใน array ในหน่วยความจำ (ข้อมูลหายเมื่อรีสตาร์ท server)
-
-### Endpoint
+เว็บเซอร์วิสจัดการเมนูกาแฟด้วย Hono เก็บข้อมูลใน array ในหน่วยความจำ (ข้อมูลหายเมื่อรีสตาร์ท server) อยู่ในโฟลเดอร์ `server/`
 
 | Method | Path | สำเร็จ | ผิดพลาด |
 | ------ | ---- | ------ | ------- |

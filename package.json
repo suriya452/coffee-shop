@@ -1,13 +1,19 @@
 {
-  "name": "ts-basic",
+  "name": "coffee-shop",
   "version": "1.0.0",
-  "type": "module",
+  "description": "",
+  "main": "index.js",
   "scripts": {
-    "start": "node index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.ts",
     "typecheck": "tsc --noEmit"
   },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "typescript": "^5.8.0"
+    "@types/node": "^24.19.4",
+    "typescript": "~6.0"
   }
 }
